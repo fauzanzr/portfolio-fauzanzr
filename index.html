@@ -1,17 +1,17 @@
 <!DOCTYPE html>
 <html lang="en" data-theme="light" class="scroll-smooth">
+
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Fauzan Zulfa Ramadhan — Background in Software Development &amp; Data</title>
+  <title>FAUZAN ZULFA RAMADHAN — Background in Software Development &amp; Data</title>
 
   <!-- Google Fonts: Plus Jakarta Sans & JetBrains Mono -->
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link
     href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
-    rel="stylesheet"
-  />
+    rel="stylesheet" />
 
   <!-- Tailwind CSS CDN -->
   <script src="https://cdn.tailwindcss.com"></script>
@@ -96,7 +96,8 @@
       -moz-osx-font-smoothing: grayscale;
     }
 
-    html, body {
+    html,
+    body {
       margin: 0;
       padding: 0;
       background-color: var(--bg);
@@ -112,13 +113,33 @@
     }
 
     /* Core Theme Utility Classes */
-    .t-bg { background-color: var(--bg); }
-    .t-surface { background-color: var(--surface); }
-    .t-card { background-color: var(--surface-card); }
-    .t-text { color: var(--text); }
-    .t-text-secondary { color: var(--text-secondary); }
-    .t-muted { color: var(--muted); }
-    .t-border { border-color: var(--border); }
+    .t-bg {
+      background-color: var(--bg);
+    }
+
+    .t-surface {
+      background-color: var(--surface);
+    }
+
+    .t-card {
+      background-color: var(--surface-card);
+    }
+
+    .t-text {
+      color: var(--text);
+    }
+
+    .t-text-secondary {
+      color: var(--text-secondary);
+    }
+
+    .t-muted {
+      color: var(--muted);
+    }
+
+    .t-border {
+      border-color: var(--border);
+    }
 
     .t-btn-primary {
       background-color: var(--btn-bg);
@@ -166,10 +187,13 @@
     }
 
     @keyframes preloaderCssFailsafe {
-      0%, 88% {
+
+      0%,
+      88% {
         opacity: 1;
         visibility: visible;
       }
+
       100% {
         opacity: 0;
         visibility: hidden;
@@ -250,7 +274,7 @@
       overflow: hidden;
     }
 
-    .mask-line > span {
+    .mask-line>span {
       display: block;
       transform: translateY(106%);
       opacity: 0;
@@ -258,8 +282,8 @@
       will-change: transform, opacity;
     }
 
-    .is-visible .mask-line > span,
-    .mask-line.is-visible > span {
+    .is-visible .mask-line>span,
+    .mask-line.is-visible>span {
       transform: translateY(0);
       opacity: 1;
     }
@@ -360,8 +384,15 @@
     }
 
     @keyframes idleHintFade {
-      0%, 100% { opacity: 0.3; }
-      50% { opacity: 0.78; }
+
+      0%,
+      100% {
+        opacity: 0.3;
+      }
+
+      50% {
+        opacity: 0.78;
+      }
     }
 
     .idle-wake-hint {
@@ -509,11 +540,9 @@
       inset: 0;
       pointer-events: none;
       opacity: 0;
-      background: radial-gradient(
-        300px circle at var(--mx, 50%) var(--my, 50%),
-        var(--touch-glow),
-        transparent 68%
-      );
+      background: radial-gradient(300px circle at var(--mx, 50%) var(--my, 50%),
+          var(--touch-glow),
+          transparent 68%);
       transition: opacity 0.35s ease;
       z-index: 1;
     }
@@ -523,7 +552,7 @@
       opacity: 1;
     }
 
-    .interactive-surface > * {
+    .interactive-surface>* {
       position: relative;
       z-index: 2;
     }
@@ -627,12 +656,14 @@
       opacity: 0;
       transform: translate(-50%, -50%);
       transition: width 0.3s var(--ease-expo), height 0.3s var(--ease-expo),
-                  background-color 0.3s ease, border-color 0.3s ease, opacity 0.25s ease;
+        background-color 0.3s ease, border-color 0.3s ease, opacity 0.25s ease;
       display: none;
     }
 
     @media (hover: hover) and (pointer: fine) {
-      #cursor-ring { display: block; }
+      #cursor-ring {
+        display: block;
+      }
     }
 
     #cursor-ring.active {
@@ -697,8 +728,17 @@
     }
 
     @keyframes pulseDot {
-      0%, 100% { opacity: 1; transform: scale(1); }
-      50% { opacity: 0.45; transform: scale(0.82); }
+
+      0%,
+      100% {
+        opacity: 1;
+        transform: scale(1);
+      }
+
+      50% {
+        opacity: 0.45;
+        transform: scale(0.82);
+      }
     }
 
     .pulse-dot {
@@ -722,12 +762,27 @@
       opacity: 0.65;
     }
 
-    .no-scrollbar::-webkit-scrollbar { display: none; }
-    .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+    .no-scrollbar::-webkit-scrollbar {
+      display: none;
+    }
+
+    .no-scrollbar {
+      -ms-overflow-style: none;
+      scrollbar-width: none;
+    }
 
     @media (prefers-reduced-motion: reduce) {
-      #page-preloader { display: none !important; animation: none !important; }
-      .mask-line > span, .reveal-up, .dvd-stage-wrap { opacity: 1 !important; transform: none !important; }
+      #page-preloader {
+        display: none !important;
+        animation: none !important;
+      }
+
+      .mask-line>span,
+      .reveal-up,
+      .dvd-stage-wrap {
+        opacity: 1 !important;
+        transform: none !important;
+      }
     }
   </style>
 </head>
@@ -737,7 +792,8 @@
        1. BRIEF EDITORIAL PRELOADER (~1.1s, DUAL JS + CSS FAILSAFE)
        ======================================================================== -->
   <div id="page-preloader" class="px-5 sm:px-8 md:px-12 py-7 sm:py-9" aria-hidden="true">
-    <div class="preloader-content max-w-[1360px] w-full mx-auto flex items-center justify-between border-b border-white/15 pb-4 font-mono text-[11px] sm:text-[12px] text-white/60">
+    <div
+      class="preloader-content max-w-[1360px] w-full mx-auto flex items-center justify-between border-b border-white/15 pb-4 font-mono text-[11px] sm:text-[12px] text-white/60">
       <span>FAUZANZR</span>
       <span id="preloader-status">INITIALIZING</span>
     </div>
@@ -745,10 +801,8 @@
     <div class="preloader-content max-w-[1360px] w-full mx-auto my-auto py-8">
       <p class="font-mono text-[12px] text-white/45 mb-3">+ Portfolio</p>
       <div class="overflow-hidden">
-        <div
-          id="preloader-greeting"
-          class="display-editorial text-[clamp(2.4rem,7vw,6rem)] font-semibold text-[#F7F7F5]"
-        >
+        <div id="preloader-greeting"
+          class="display-editorial text-[clamp(2.4rem,7vw,6rem)] font-semibold text-[#F7F7F5]">
           FAUZANZR
         </div>
       </div>
@@ -759,7 +813,8 @@
         <span class="font-mono text-[11px] sm:text-[12px] text-white/50">
           SOFTWARE DEVELOPMENT · DATA
         </span>
-        <div class="font-mono text-[32px] sm:text-[48px] md:text-[56px] leading-none font-medium tracking-tight text-[#F7F7F5] tabular-nums">
+        <div
+          class="font-mono text-[32px] sm:text-[48px] md:text-[56px] leading-none font-medium tracking-tight text-[#F7F7F5] tabular-nums">
           <span id="preloader-counter">00</span><span class="text-white/40 text-[20px] sm:text-[28px]">%</span>
         </div>
       </div>
@@ -774,40 +829,24 @@
        ======================================================================== -->
   <header class="editorial-header fixed top-0 inset-x-0 z-50">
     <div class="max-w-[1360px] mx-auto px-5 sm:px-8 md:px-12 h-16 sm:h-[72px] flex items-center justify-between gap-4">
-      <a
-        id="brand-top-link"
-        href="#top"
-        class="font-semibold text-[15px] sm:text-[16px] tracking-[-0.02em] t-text hover:opacity-65 transition-opacity"
-      >
+      <a id="brand-top-link" href="#top"
+        class="font-semibold text-[15px] sm:text-[16px] tracking-[-0.02em] t-text hover:opacity-65 transition-opacity">
         FAUZANZR
       </a>
 
       <div class="flex items-center gap-2 sm:gap-3">
         <!-- Light / Dark Theme Toggle -->
-        <button
-          id="theme-toggle-btn"
-          type="button"
-          aria-label="Toggle color theme"
-          aria-pressed="false"
-          class="t-btn-outline inline-flex items-center gap-1.5 font-mono text-[12px] px-3 py-1.5 rounded-full cursor-pointer"
-        >
+        <button id="theme-toggle-btn" type="button" aria-label="Toggle color theme" aria-pressed="false"
+          class="t-btn-outline inline-flex items-center gap-1.5 font-mono text-[12px] px-3 py-1.5 rounded-full cursor-pointer">
           <span id="theme-toggle-icon" aria-hidden="true">☾</span>
           <span id="theme-toggle-label" class="hidden sm:inline">Dark</span>
         </button>
 
         <!-- Menu Closed / Open Toggle -->
-        <button
-          id="menu-toggle-btn"
-          type="button"
-          aria-expanded="false"
-          aria-controls="menu-overlay"
-          class="inline-flex items-center gap-2.5 font-mono text-[12px] sm:text-[13px] t-text px-3.5 py-1.5 rounded-full border t-border hover:opacity-75 transition-opacity cursor-pointer"
-        >
-          <span
-            id="menu-status-dot"
-            class="w-1.5 h-1.5 rounded-full transition-transform duration-300"
-            style="background-color: var(--text);"
-          ></span>
+        <button id="menu-toggle-btn" type="button" aria-expanded="false" aria-controls="menu-overlay"
+          class="inline-flex items-center gap-2.5 font-mono text-[12px] sm:text-[13px] t-text px-3.5 py-1.5 rounded-full border t-border hover:opacity-75 transition-opacity cursor-pointer">
+          <span id="menu-status-dot" class="w-1.5 h-1.5 rounded-full transition-transform duration-300"
+            style="background-color: var(--text);"></span>
           <span id="menu-status-text">Closed</span>
         </button>
       </div>
@@ -817,12 +856,8 @@
   <!-- ========================================================================
        FULL-SCREEN EDITORIAL NAVIGATION OVERLAY
        ======================================================================== -->
-  <nav
-    id="menu-overlay"
-    aria-hidden="true"
-    aria-label="Primary navigation"
-    class="fixed inset-0 z-40 t-bg pt-24 pb-28 px-5 sm:px-8 md:px-12 flex flex-col justify-between overflow-y-auto"
-  >
+  <nav id="menu-overlay" aria-hidden="true" aria-label="Primary navigation"
+    class="fixed inset-0 z-40 t-bg pt-24 pb-28 px-5 sm:px-8 md:px-12 flex flex-col justify-between overflow-y-auto">
     <div class="max-w-[1360px] w-full mx-auto my-auto">
       <p class="overlay-item font-mono text-[12px] t-muted mb-6" style="transition-delay: 40ms;">
         + Navigation
@@ -833,7 +868,8 @@
           <a href="#works" class="overlay-link arrow-link py-5 sm:py-6 flex items-baseline justify-between gap-4 group">
             <div class="flex items-baseline gap-4 sm:gap-8">
               <span class="font-mono text-[13px] t-muted">01</span>
-              <span class="heading-editorial text-[32px] sm:text-[52px] font-semibold t-text group-hover:opacity-65 transition-opacity">Works</span>
+              <span
+                class="heading-editorial text-[32px] sm:text-[52px] font-semibold t-text group-hover:opacity-65 transition-opacity">Works</span>
             </div>
             <span class="arrow-glyph font-mono text-[20px] sm:text-[24px] t-muted">↗</span>
           </a>
@@ -843,27 +879,32 @@
           <a href="#about" class="overlay-link arrow-link py-5 sm:py-6 flex items-baseline justify-between gap-4 group">
             <div class="flex items-baseline gap-4 sm:gap-8">
               <span class="font-mono text-[13px] t-muted">02</span>
-              <span class="heading-editorial text-[32px] sm:text-[52px] font-semibold t-text group-hover:opacity-65 transition-opacity">About</span>
+              <span
+                class="heading-editorial text-[32px] sm:text-[52px] font-semibold t-text group-hover:opacity-65 transition-opacity">About</span>
             </div>
             <span class="arrow-glyph font-mono text-[20px] sm:text-[24px] t-muted">↗</span>
           </a>
         </li>
 
         <li class="overlay-item border-b t-border" style="transition-delay: 180ms;">
-          <a href="#services" class="overlay-link arrow-link py-5 sm:py-6 flex items-baseline justify-between gap-4 group">
+          <a href="#services"
+            class="overlay-link arrow-link py-5 sm:py-6 flex items-baseline justify-between gap-4 group">
             <div class="flex items-baseline gap-4 sm:gap-8">
               <span class="font-mono text-[13px] t-muted">03</span>
-              <span class="heading-editorial text-[32px] sm:text-[52px] font-semibold t-text group-hover:opacity-65 transition-opacity">Services</span>
+              <span
+                class="heading-editorial text-[32px] sm:text-[52px] font-semibold t-text group-hover:opacity-65 transition-opacity">Services</span>
             </div>
             <span class="arrow-glyph font-mono text-[20px] sm:text-[24px] t-muted">↗</span>
           </a>
         </li>
 
         <li class="overlay-item border-b t-border" style="transition-delay: 230ms;">
-          <a href="#contact" class="overlay-link arrow-link py-5 sm:py-6 flex items-baseline justify-between gap-4 group">
+          <a href="#contact"
+            class="overlay-link arrow-link py-5 sm:py-6 flex items-baseline justify-between gap-4 group">
             <div class="flex items-baseline gap-4 sm:gap-8">
               <span class="font-mono text-[13px] t-muted">04</span>
-              <span class="heading-editorial text-[32px] sm:text-[52px] font-semibold t-text group-hover:opacity-65 transition-opacity">Contact</span>
+              <span
+                class="heading-editorial text-[32px] sm:text-[52px] font-semibold t-text group-hover:opacity-65 transition-opacity">Contact</span>
             </div>
             <span class="arrow-glyph font-mono text-[20px] sm:text-[24px] t-muted">↗</span>
           </a>
@@ -871,29 +912,20 @@
       </ul>
     </div>
 
-    <div class="overlay-item max-w-[1360px] w-full mx-auto pt-8 flex flex-col sm:flex-row sm:items-center justify-between gap-4 font-mono text-[12px] t-muted" style="transition-delay: 270ms;">
-      <span>Fauzan Zulfa Ramadhan · Portfolio</span>
+    <div
+      class="overlay-item max-w-[1360px] w-full mx-auto pt-8 flex flex-col sm:flex-row sm:items-center justify-between gap-4 font-mono text-[12px] t-muted"
+      style="transition-delay: 270ms;">
+      <span>FAUZAN ZULFA RAMADHAN · Portfolio</span>
       <div class="flex flex-wrap items-center gap-6">
-        <a
-          href="https://www.linkedin.com/in/fauzanzulfar"
-          target="_blank"
-          rel="noopener noreferrer"
-          class="arrow-link t-text hover:opacity-65 transition-opacity"
-        >
+        <a href="https://www.linkedin.com/in/fauzanzulfar" target="_blank" rel="noopener noreferrer"
+          class="arrow-link t-text hover:opacity-65 transition-opacity">
           LinkedIn <span class="arrow-glyph">↗</span>
         </a>
-        <a
-          href="https://www.instagram.com/fauzanzulfar/"
-          target="_blank"
-          rel="noopener noreferrer"
-          class="arrow-link t-text hover:opacity-65 transition-opacity"
-        >
+        <a href="https://www.instagram.com/fauzanzulfar/" target="_blank" rel="noopener noreferrer"
+          class="arrow-link t-text hover:opacity-65 transition-opacity">
           Instagram <span class="arrow-glyph">↗</span>
         </a>
-        <a
-          href="mailto:fauzanzulfar@gmail.com"
-          class="arrow-link t-text hover:opacity-65 transition-opacity"
-        >
+        <a href="mailto:fauzanzulfar@gmail.com" class="arrow-link t-text hover:opacity-65 transition-opacity">
           Email <span class="arrow-glyph">↗</span>
         </a>
       </div>
@@ -912,12 +944,8 @@
   </div>
 
   <!-- Floating Bottom-Center Close Button (Solid Black, No Outline) -->
-  <button
-    id="floating-close-btn"
-    type="button"
-    aria-label="Close current view"
-    class="inline-flex items-center gap-2.5 px-6 py-3 rounded-full font-mono text-[13px] tracking-tight cursor-pointer"
-  >
+  <button id="floating-close-btn" type="button" aria-label="Close current view"
+    class="inline-flex items-center gap-2.5 px-6 py-3 rounded-full font-mono text-[13px] tracking-tight cursor-pointer">
     <span>Close</span>
     <span class="text-[16px] leading-none">×</span>
   </button>
@@ -925,10 +953,12 @@
   <!-- Editorial Page / Section Transition Curtain -->
   <div id="route-transition-curtain" aria-hidden="true">
     <div id="route-transition-label" class="text-center px-6">
-      <p id="route-transition-kicker" class="font-mono text-[11px] sm:text-[12px] uppercase tracking-[0.22em] opacity-60 mb-2">
+      <p id="route-transition-kicker"
+        class="font-mono text-[11px] sm:text-[12px] uppercase tracking-[0.22em] opacity-60 mb-2">
         + Navigating
       </p>
-      <div id="route-transition-title" class="heading-editorial text-[28px] sm:text-[42px] md:text-[52px] font-semibold">
+      <div id="route-transition-title"
+        class="heading-editorial text-[28px] sm:text-[42px] md:text-[52px] font-semibold">
         FAUZANZR
       </div>
     </div>
@@ -937,33 +967,23 @@
   <!-- ========================================================================
        FULL-SCREEN ADAPTIVE DOT-GRID IDLE SCREENSAVER OVERLAY
        ======================================================================== -->
-  <div
-    id="dvd-fullscreen"
-    class="dot-grid-canvas"
-    role="dialog"
-    aria-modal="true"
-    aria-label="Portrait idle screensaver"
-    aria-hidden="true"
-  >
+  <div id="dvd-fullscreen" class="dot-grid-canvas" role="dialog" aria-modal="true"
+    aria-label="Portrait idle screensaver" aria-hidden="true">
     <!-- Fullscreen Bouncing Photo Tile (NO DVD Text) -->
     <div id="dvd-fs-bouncer" class="dvd-bouncer">
       <div id="dvd-fs-tile" class="dvd-tile w-28 h-28 sm:w-36 sm:h-36 rounded-2xl overflow-hidden relative">
-        <img
-          id="dvd-fs-img"
-          src="1000228320.jpg"
-          alt="Fauzan Zulfa Ramadhan"
-          class="w-full h-full object-cover object-top block"
-        />
-        <div
-          id="dvd-fs-fallback"
-          class="hidden w-full h-full flex items-center justify-center p-2 t-card"
-          aria-hidden="true"
-        >
+        <img id="dvd-fs-img" src="1000228320.jpg" alt="FAUZAN ZULFA RAMADHAN"
+          class="w-full h-full object-cover object-top block" />
+        <div id="dvd-fs-fallback" class="hidden w-full h-full flex items-center justify-center p-2 t-card"
+          aria-hidden="true">
           <svg viewBox="0 0 120 120" class="w-full h-full">
-            <rect x="8" y="8" width="104" height="104" rx="14" fill="none" stroke="var(--border-strong)" stroke-width="1.4" />
+            <rect x="8" y="8" width="104" height="104" rx="14" fill="none" stroke="var(--border-strong)"
+              stroke-width="1.4" />
             <circle cx="60" cy="44" r="16" fill="none" stroke="var(--text)" stroke-width="2.2" />
-            <path d="M 32 90 C 32 72, 88 72, 88 90" fill="none" stroke="var(--text)" stroke-width="2.2" stroke-linecap="round" />
-            <text x="60" y="109" text-anchor="middle" fill="var(--text)" font-family="JetBrains Mono, monospace" font-size="13" letter-spacing="2.5">FZR</text>
+            <path d="M 32 90 C 32 72, 88 72, 88 90" fill="none" stroke="var(--text)" stroke-width="2.2"
+              stroke-linecap="round" />
+            <text x="60" y="109" text-anchor="middle" fill="var(--text)" font-family="JetBrains Mono, monospace"
+              font-size="13" letter-spacing="2.5">FZR</text>
           </svg>
         </div>
       </div>
@@ -971,7 +991,8 @@
 
     <!-- Fullscreen Corner Hit Flash -->
     <div id="dvd-fs-corner-flash" class="dvd-corner-flash">
-      <span class="t-btn-primary font-mono text-[13px] sm:text-[16px] tracking-[0.28em] uppercase px-4 py-1.5 rounded-full shadow-lg">
+      <span
+        class="t-btn-primary font-mono text-[13px] sm:text-[16px] tracking-[0.28em] uppercase px-4 py-1.5 rounded-full shadow-lg">
         CORNER HIT!
       </span>
     </div>
@@ -980,7 +1001,8 @@
     <div class="fixed top-6 left-6 z-10 font-mono text-[11px] tracking-[0.2em] uppercase t-muted pointer-events-none">
       00 / PORTRAIT · IDLE
     </div>
-    <div class="idle-wake-hint fixed bottom-7 inset-x-0 z-10 text-center font-mono text-[11px] sm:text-[12px] tracking-[0.16em] uppercase t-muted pointer-events-none px-4">
+    <div
+      class="idle-wake-hint fixed bottom-7 inset-x-0 z-10 text-center font-mono text-[11px] sm:text-[12px] tracking-[0.16em] uppercase t-muted pointer-events-none px-4">
       Tap, move, or press any key to return
     </div>
   </div>
@@ -996,32 +1018,24 @@
           <!-- Adaptive Dot-Grid Bouncing Photo Stage -->
           <div class="hero-animate w-full lg:w-[400px] xl:w-[420px] shrink-0 self-stretch lg:self-end">
             <div class="dvd-stage-wrap w-full">
-              <div
-                id="dvd-stage"
-                role="button"
-                tabindex="0"
-                aria-label="Launch fullscreen bouncing portrait view"
-                class="dot-grid-canvas w-full h-[250px] sm:h-[280px] rounded-2xl cursor-pointer"
-              >
+              <div id="dvd-stage" role="button" tabindex="0" aria-label="Launch fullscreen bouncing portrait view"
+                class="dot-grid-canvas w-full h-[250px] sm:h-[280px] rounded-2xl cursor-pointer">
                 <!-- Diagonally Bouncing Photo Tile (NO DVD Text) -->
                 <div id="dvd-hero-bouncer" class="dvd-bouncer">
-                  <div id="dvd-hero-tile" class="dvd-tile w-24 h-24 sm:w-28 sm:h-28 rounded-xl overflow-hidden relative">
-                    <img
-                      id="dvd-hero-img"
-                      src="1000228320.jpg"
-                      alt="Fauzan Zulfa Ramadhan"
-                      class="w-full h-full object-cover object-top block"
-                    />
-                    <div
-                      id="dvd-hero-fallback"
-                      class="hidden w-full h-full flex items-center justify-center p-1.5 t-card"
-                      aria-hidden="true"
-                    >
+                  <div id="dvd-hero-tile"
+                    class="dvd-tile w-24 h-24 sm:w-28 sm:h-28 rounded-xl overflow-hidden relative">
+                    <img id="dvd-hero-img" src="1000228320.jpg" alt="FAUZAN ZULFA RAMADHAN"
+                      class="w-full h-full object-cover object-top block" />
+                    <div id="dvd-hero-fallback"
+                      class="hidden w-full h-full flex items-center justify-center p-1.5 t-card" aria-hidden="true">
                       <svg viewBox="0 0 120 120" class="w-full h-full">
-                        <rect x="8" y="8" width="104" height="104" rx="14" fill="none" stroke="var(--border-strong)" stroke-width="1.5" />
+                        <rect x="8" y="8" width="104" height="104" rx="14" fill="none" stroke="var(--border-strong)"
+                          stroke-width="1.5" />
                         <circle cx="60" cy="43" r="16" fill="none" stroke="var(--text)" stroke-width="2.4" />
-                        <path d="M 32 88 C 32 71, 88 71, 88 88" fill="none" stroke="var(--text)" stroke-width="2.4" stroke-linecap="round" />
-                        <text x="60" y="109" text-anchor="middle" fill="var(--text)" font-family="JetBrains Mono, monospace" font-size="14" letter-spacing="2">FZR</text>
+                        <path d="M 32 88 C 32 71, 88 71, 88 88" fill="none" stroke="var(--text)" stroke-width="2.4"
+                          stroke-linecap="round" />
+                        <text x="60" y="109" text-anchor="middle" fill="var(--text)"
+                          font-family="JetBrains Mono, monospace" font-size="14" letter-spacing="2">FZR</text>
                       </svg>
                     </div>
                   </div>
@@ -1029,14 +1043,16 @@
 
                 <!-- Brief Corner Hit Flash -->
                 <div id="dvd-hero-corner-flash" class="dvd-corner-flash">
-                  <span class="t-btn-primary font-mono text-[10px] tracking-[0.22em] uppercase px-3 py-1 rounded-full shadow-md">
+                  <span
+                    class="t-btn-primary font-mono text-[10px] tracking-[0.22em] uppercase px-3 py-1 rounded-full shadow-md">
                     CORNER HIT!
                   </span>
                 </div>
               </div>
 
               <!-- Minimal Mono Caption + Corner Hit Counter + Fullscreen Trigger -->
-              <div class="mt-2.5 px-0.5 flex items-center justify-between gap-2 font-mono text-[10px] sm:text-[11px] t-muted">
+              <div
+                class="mt-2.5 px-0.5 flex items-center justify-between gap-2 font-mono text-[10px] sm:text-[11px] t-muted">
                 <div class="flex items-center gap-2 min-w-0">
                   <span>00 / PORTRAIT</span>
                   <span class="opacity-40">·</span>
@@ -1044,11 +1060,8 @@
                     HITS <span id="dvd-corner-count" class="tabular-nums">00</span>
                   </span>
                 </div>
-                <button
-                  id="launch-dvd-fullscreen-btn"
-                  type="button"
-                  class="arrow-link t-text hover:opacity-65 transition-opacity cursor-pointer shrink-0"
-                >
+                <button id="launch-dvd-fullscreen-btn" type="button"
+                  class="arrow-link t-text hover:opacity-65 transition-opacity cursor-pointer shrink-0">
                   Fullscreen <span class="arrow-glyph">↗</span>
                 </button>
               </div>
@@ -1062,21 +1075,25 @@
             </p>
 
             <h1 class="hero-animate display-editorial text-[clamp(2.55rem,7.8vw,6.8rem)] font-semibold t-text">
-              <span class="mask-line"><span style="transition-delay: 60ms;">Fauzan Zulfa</span></span>
-              <span class="mask-line"><span style="transition-delay: 140ms;">Ramadhan</span></span>
+              <span class="mask-line"><span style="transition-delay: 60ms;">FAUZAN ZULFA</span></span>
+              <span class="mask-line"><span style="transition-delay: 140ms;">RAMADHAN</span></span>
             </h1>
           </div>
         </div>
 
         <div class="mt-8 sm:mt-11 max-w-[700px] reveal-up" style="transition-delay: 200ms;">
-          <p class="text-[17px] sm:text-[21px] md:text-[23px] leading-[1.55] tracking-[-0.015em] t-text-secondary font-normal">
-            Focused on scalable full-stack software development, workflow automation, and data-driven business intelligence that improve accuracy and operational efficiency.
+          <p
+            class="text-[17px] sm:text-[21px] md:text-[23px] leading-[1.55] tracking-[-0.015em] t-text-secondary font-normal">
+            Focused on scalable full-stack software development, workflow automation, and data-driven business
+            intelligence that improve accuracy and operational efficiency.
           </p>
         </div>
       </div>
 
       <div class="max-w-[1360px] w-full mx-auto pt-16 sm:pt-20">
-        <div class="border-t t-border pt-5 flex flex-col sm:flex-row sm:items-center justify-between gap-3 text-[12px] sm:text-[13px] font-mono t-muted reveal-up" style="transition-delay: 260ms;">
+        <div
+          class="border-t t-border pt-5 flex flex-col sm:flex-row sm:items-center justify-between gap-3 text-[12px] sm:text-[13px] font-mono t-muted reveal-up"
+          style="transition-delay: 260ms;">
           <div class="flex flex-wrap items-center gap-x-2 gap-y-1">
             <span>Full-Stack Development</span>
             <span>·</span>
@@ -1084,7 +1101,8 @@
             <span>·</span>
             <span>Digitalization</span>
           </div>
-          <a href="#works" class="inline-flex items-center gap-2 t-text hover:opacity-65 transition-opacity self-start sm:self-auto">
+          <a href="#works"
+            class="inline-flex items-center gap-2 t-text hover:opacity-65 transition-opacity self-start sm:self-auto">
             <span>Scroll to explore</span>
             <span>↓</span>
           </a>
@@ -1104,56 +1122,50 @@
           </div>
           <div class="lg:col-span-5 reveal-up" style="transition-delay: 80ms;">
             <p class="text-[15px] sm:text-[16px] leading-[1.65] t-muted">
-              Real-world engineering, ERP, industrial digitalization, and analytics systems delivered across manufacturing, mining, telecom, and tech.
+              Real-world engineering, ERP, industrial digitalization, and analytics systems delivered across
+              manufacturing, mining, telecom, and tech.
             </p>
           </div>
         </div>
 
         <!-- Numbered Index Switcher (01–06) + Prev/Next -->
-        <div
-          id="works-index-bar"
+        <div id="works-index-bar"
           class="reveal-up flex items-center justify-between gap-3 pb-5 mb-8 sm:pb-6 sm:mb-10 border-b t-border"
-          style="transition-delay: 100ms;"
-        >
-          <div class="flex items-center gap-1 sm:gap-2 overflow-x-auto no-scrollbar py-0.5 min-w-0" role="tablist" aria-label="Project index">
-            <button type="button" data-index="0" class="index-btn shrink-0 font-mono text-[13px] sm:text-[14px] px-3 sm:px-3.5 py-1.5 sm:py-2 rounded-full transition-all duration-300 cursor-pointer">01</button>
-            <button type="button" data-index="1" class="index-btn shrink-0 font-mono text-[13px] sm:text-[14px] px-3 sm:px-3.5 py-1.5 sm:py-2 rounded-full transition-all duration-300 cursor-pointer">02</button>
-            <button type="button" data-index="2" class="index-btn shrink-0 font-mono text-[13px] sm:text-[14px] px-3 sm:px-3.5 py-1.5 sm:py-2 rounded-full transition-all duration-300 cursor-pointer">03</button>
-            <button type="button" data-index="3" class="index-btn shrink-0 font-mono text-[13px] sm:text-[14px] px-3 sm:px-3.5 py-1.5 sm:py-2 rounded-full transition-all duration-300 cursor-pointer">04</button>
-            <button type="button" data-index="4" class="index-btn shrink-0 font-mono text-[13px] sm:text-[14px] px-3 sm:px-3.5 py-1.5 sm:py-2 rounded-full transition-all duration-300 cursor-pointer">05</button>
-            <button type="button" data-index="5" class="index-btn shrink-0 font-mono text-[13px] sm:text-[14px] px-3 sm:px-3.5 py-1.5 sm:py-2 rounded-full transition-all duration-300 cursor-pointer">06</button>
+          style="transition-delay: 100ms;">
+          <div class="flex items-center gap-1 sm:gap-2 overflow-x-auto no-scrollbar py-0.5 min-w-0" role="tablist"
+            aria-label="Project index">
+            <button type="button" data-index="0"
+              class="index-btn shrink-0 font-mono text-[13px] sm:text-[14px] px-3 sm:px-3.5 py-1.5 sm:py-2 rounded-full transition-all duration-300 cursor-pointer">01</button>
+            <button type="button" data-index="1"
+              class="index-btn shrink-0 font-mono text-[13px] sm:text-[14px] px-3 sm:px-3.5 py-1.5 sm:py-2 rounded-full transition-all duration-300 cursor-pointer">02</button>
+            <button type="button" data-index="2"
+              class="index-btn shrink-0 font-mono text-[13px] sm:text-[14px] px-3 sm:px-3.5 py-1.5 sm:py-2 rounded-full transition-all duration-300 cursor-pointer">03</button>
+            <button type="button" data-index="3"
+              class="index-btn shrink-0 font-mono text-[13px] sm:text-[14px] px-3 sm:px-3.5 py-1.5 sm:py-2 rounded-full transition-all duration-300 cursor-pointer">04</button>
+            <button type="button" data-index="4"
+              class="index-btn shrink-0 font-mono text-[13px] sm:text-[14px] px-3 sm:px-3.5 py-1.5 sm:py-2 rounded-full transition-all duration-300 cursor-pointer">05</button>
+            <button type="button" data-index="5"
+              class="index-btn shrink-0 font-mono text-[13px] sm:text-[14px] px-3 sm:px-3.5 py-1.5 sm:py-2 rounded-full transition-all duration-300 cursor-pointer">06</button>
           </div>
 
           <div class="flex items-center gap-1.5 sm:gap-2 shrink-0">
-            <button
-              id="prev-project-btn"
-              type="button"
-              aria-label="Previous project"
-              class="t-btn-outline w-9 h-9 sm:w-10 sm:h-10 rounded-full flex items-center justify-center font-mono text-[13px] sm:text-[14px] cursor-pointer"
-            >
+            <button id="prev-project-btn" type="button" aria-label="Previous project"
+              class="t-btn-outline w-9 h-9 sm:w-10 sm:h-10 rounded-full flex items-center justify-center font-mono text-[13px] sm:text-[14px] cursor-pointer">
               ←
             </button>
-            <button
-              id="next-project-btn"
-              type="button"
-              aria-label="Next project"
-              class="t-btn-outline w-9 h-9 sm:w-10 sm:h-10 rounded-full flex items-center justify-center font-mono text-[13px] sm:text-[14px] cursor-pointer"
-            >
+            <button id="next-project-btn" type="button" aria-label="Next project"
+              class="t-btn-outline w-9 h-9 sm:w-10 sm:h-10 rounded-full flex items-center justify-center font-mono text-[13px] sm:text-[14px] cursor-pointer">
               →
             </button>
           </div>
         </div>
 
         <!-- Main Interactive Showcase Stage -->
-        <div id="works-showcase-stage" class="stage-transition grid grid-cols-1 lg:grid-cols-12 gap-7 sm:gap-8 lg:gap-12 items-center">
+        <div id="works-showcase-stage"
+          class="stage-transition grid grid-cols-1 lg:grid-cols-12 gap-7 sm:gap-8 lg:gap-12 items-center">
           <div class="lg:col-span-7 min-w-0">
-            <div
-              id="project-mockup-container"
-              role="button"
-              tabindex="0"
-              aria-label="Open project case study details"
-              class="interactive-surface accent-surface relative w-full min-h-[240px] sm:aspect-[16/11] rounded-2xl border t-border t-surface p-4 sm:p-6 md:p-8 flex items-stretch justify-center overflow-hidden cursor-pointer"
-            >
+            <div id="project-mockup-container" role="button" tabindex="0" aria-label="Open project case study details"
+              class="interactive-surface accent-surface relative w-full min-h-[240px] sm:aspect-[16/11] rounded-2xl border t-border t-surface p-4 sm:p-6 md:p-8 flex items-stretch justify-center overflow-hidden cursor-pointer">
               <!-- Populated dynamically -->
             </div>
           </div>
@@ -1173,11 +1185,8 @@
           <p class="font-mono text-[12px] t-muted">
             Tip: Swipe left/right, tap a card, or use ← / → keys
           </p>
-          <button
-            id="toggle-all-works-btn"
-            type="button"
-            class="t-btn-outline arrow-link inline-flex items-center gap-2 text-[14px] sm:text-[15px] font-medium px-6 py-3 rounded-full cursor-pointer self-start sm:self-auto"
-          >
+          <button id="toggle-all-works-btn" type="button"
+            class="t-btn-outline arrow-link inline-flex items-center gap-2 text-[14px] sm:text-[15px] font-medium px-6 py-3 rounded-full cursor-pointer self-start sm:self-auto">
             <span id="toggle-all-works-label">View all works</span>
             <span class="arrow-glyph font-mono">↗</span>
           </button>
@@ -1218,20 +1227,21 @@
           <div class="lg:col-span-7 lg:pl-8 reveal-up" style="transition-delay: 100ms;">
             <div class="space-y-6 text-[17px] sm:text-[20px] leading-[1.62] tracking-[-0.01em] t-text-secondary">
               <p>
-                I'm Fauzan Zulfa Ramadhan, a full-stack software developer and data specialist from Indonesia. I combine solid analytical thinking with clean engineering to build systems that eliminate manual bottlenecks and bring clarity to complex operations.
+                I'm Fauzan Zulfa Ramadhan, a full-stack software developer and data specialist from Indonesia. I combine
+                solid analytical thinking with clean engineering to build systems that eliminate manual bottlenecks and
+                bring clarity to complex operations.
               </p>
               <p class="t-muted">
-                With hands-on experience across manufacturing digitalization, mining analytics, Odoo ERP, and web platforms, I focus on delivering scalable, maintainable software and real-time dashboards that support faster decisions.
+                With hands-on experience across manufacturing digitalization, mining analytics, Odoo ERP, and web
+                platforms, I focus on delivering scalable, maintainable software and real-time dashboards that support
+                faster decisions.
               </p>
             </div>
 
             <div class="mt-10">
-              <button
-                id="open-about-drawer-btn"
-                type="button"
+              <button id="open-about-drawer-btn" type="button"
                 class="arrow-link inline-flex items-center gap-2.5 text-[15px] font-medium t-text border-b pb-1.5 hover:opacity-65 transition-opacity cursor-pointer"
-                style="border-color: var(--text);"
-              >
+                style="border-color: var(--text);">
                 <span>More about me</span>
                 <span class="arrow-glyph font-mono">↗</span>
               </button>
@@ -1252,17 +1262,20 @@
         </div>
 
         <div class="reveal-up border-t border-b t-border" style="transition-delay: 90ms;">
-          <div class="service-row interactive-surface accent-surface py-7 sm:py-8 px-3 sm:px-4 grid grid-cols-1 md:grid-cols-12 gap-3 md:gap-6 items-baseline border-b t-border cursor-pointer">
+          <div
+            class="service-row interactive-surface accent-surface py-7 sm:py-8 px-3 sm:px-4 grid grid-cols-1 md:grid-cols-12 gap-3 md:gap-6 items-baseline border-b t-border cursor-pointer">
             <span class="md:col-span-2 font-mono text-[13px] t-muted">01</span>
             <h3 class="md:col-span-4 text-[20px] sm:text-[24px] font-medium tracking-[-0.02em] t-text">
               Full-Stack Development
             </h3>
             <p class="md:col-span-6 text-[15px] leading-relaxed t-muted">
-              Scalable web applications, internal portals, and APIs built with React, Next.js, Express.js, Laravel, and Golang.
+              Scalable web applications, internal portals, and APIs built with React, Next.js, Express.js, Laravel, and
+              Golang.
             </p>
           </div>
 
-          <div class="service-row interactive-surface accent-surface py-7 sm:py-8 px-3 sm:px-4 grid grid-cols-1 md:grid-cols-12 gap-3 md:gap-6 items-baseline border-b t-border cursor-pointer">
+          <div
+            class="service-row interactive-surface accent-surface py-7 sm:py-8 px-3 sm:px-4 grid grid-cols-1 md:grid-cols-12 gap-3 md:gap-6 items-baseline border-b t-border cursor-pointer">
             <span class="md:col-span-2 font-mono text-[13px] t-muted">02</span>
             <h3 class="md:col-span-4 text-[20px] sm:text-[24px] font-medium tracking-[-0.02em] t-text">
               Business Intelligence
@@ -1272,24 +1285,23 @@
             </p>
           </div>
 
-          <div class="service-row interactive-surface accent-surface py-7 sm:py-8 px-3 sm:px-4 grid grid-cols-1 md:grid-cols-12 gap-3 md:gap-6 items-baseline cursor-pointer">
+          <div
+            class="service-row interactive-surface accent-surface py-7 sm:py-8 px-3 sm:px-4 grid grid-cols-1 md:grid-cols-12 gap-3 md:gap-6 items-baseline cursor-pointer">
             <span class="md:col-span-2 font-mono text-[13px] t-muted">03</span>
             <h3 class="md:col-span-4 text-[20px] sm:text-[24px] font-medium tracking-[-0.02em] t-text">
               Data &amp; Databases
             </h3>
             <p class="md:col-span-6 text-[15px] leading-relaxed t-muted">
-              Structured data modeling, standardization, and management across PostgreSQL, MySQL, Microsoft SQL Server, and Python.
+              Structured data modeling, standardization, and management across PostgreSQL, MySQL, Microsoft SQL Server,
+              and Python.
             </p>
           </div>
         </div>
 
         <!-- Standalone CTA Directly Below Services -->
         <div class="reveal-up mt-12 sm:mt-14" style="transition-delay: 140ms;">
-          <button
-            id="open-contact-drawer-btn"
-            type="button"
-            class="t-btn-primary arrow-link inline-flex items-center gap-2.5 text-[15px] font-medium px-7 py-3.5 rounded-full cursor-pointer"
-          >
+          <button id="open-contact-drawer-btn" type="button"
+            class="t-btn-primary arrow-link inline-flex items-center gap-2.5 text-[15px] font-medium px-7 py-3.5 rounded-full cursor-pointer">
             <span>Connect with me here.</span>
             <span class="arrow-glyph font-mono">↗</span>
           </button>
@@ -1309,57 +1321,41 @@
       </div>
 
       <div class="reveal-up" style="transition-delay: 80ms;">
-        <h2
-          class="display-editorial text-[clamp(2.8rem,9.5vw,8.8rem)] font-semibold t-text overflow-hidden py-2"
-          aria-live="polite"
-        >
+        <h2 class="display-editorial text-[clamp(2.8rem,9.5vw,8.8rem)] font-semibold t-text overflow-hidden py-2"
+          aria-live="polite">
           <span id="closing-phrase" class="closing-phrase-text">Sampai Jumpa..</span>
         </h2>
       </div>
 
-      <div class="reveal-up mt-12 sm:mt-16 flex flex-wrap items-center gap-x-8 sm:gap-x-12 gap-y-4" style="transition-delay: 140ms;">
-        <a
-          href="https://www.linkedin.com/in/fauzanzulfar"
-          target="_blank"
-          rel="noopener noreferrer"
-          class="arrow-link text-[17px] sm:text-[20px] font-medium t-text hover:opacity-65 transition-opacity"
-        >
+      <div class="reveal-up mt-12 sm:mt-16 flex flex-wrap items-center gap-x-8 sm:gap-x-12 gap-y-4"
+        style="transition-delay: 140ms;">
+        <a href="https://www.linkedin.com/in/fauzanzulfar" target="_blank" rel="noopener noreferrer"
+          class="arrow-link text-[17px] sm:text-[20px] font-medium t-text hover:opacity-65 transition-opacity">
           LinkedIn<span class="arrow-glyph font-mono text-[16px] ml-0.5">↗</span>
         </a>
 
-        <a
-          href="https://www.instagram.com/fauzanzulfar/"
-          target="_blank"
-          rel="noopener noreferrer"
-          class="arrow-link text-[17px] sm:text-[20px] font-medium t-text hover:opacity-65 transition-opacity"
-        >
+        <a href="https://www.instagram.com/fauzanzulfar/" target="_blank" rel="noopener noreferrer"
+          class="arrow-link text-[17px] sm:text-[20px] font-medium t-text hover:opacity-65 transition-opacity">
           Instagram<span class="arrow-glyph font-mono text-[16px] ml-0.5">↗</span>
         </a>
 
-        <a
-          href="mailto:fauzanzulfar@gmail.com"
-          class="arrow-link text-[17px] sm:text-[20px] font-medium t-text hover:opacity-65 transition-opacity"
-        >
+        <a href="mailto:fauzanzulfar@gmail.com"
+          class="arrow-link text-[17px] sm:text-[20px] font-medium t-text hover:opacity-65 transition-opacity">
           Email<span class="arrow-glyph font-mono text-[16px] ml-0.5">↗</span>
         </a>
 
-        <button
-          id="footer-open-contact-btn"
-          type="button"
-          class="arrow-link font-mono text-[13px] t-muted hover:opacity-100 transition-opacity cursor-pointer sm:ml-auto"
-        >
+        <button id="footer-open-contact-btn" type="button"
+          class="arrow-link font-mono text-[13px] t-muted hover:opacity-100 transition-opacity cursor-pointer sm:ml-auto">
           Send a message <span class="arrow-glyph">↗</span>
         </button>
       </div>
 
-      <div class="mt-20 pt-6 border-t t-border flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4 font-mono text-[12px] sm:text-[13px] t-muted">
-        <div>© 2026 Fauzan Zulfa Ramadhan</div>
+      <div
+        class="mt-20 pt-6 border-t t-border flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4 font-mono text-[12px] sm:text-[13px] t-muted">
+        <div>© 2026 FAUZANZR</div>
         <div id="live-wib-clock" class="t-text-secondary">WIB --:--:--</div>
-        <button
-          id="back-to-top-btn"
-          type="button"
-          class="inline-flex items-center gap-1.5 t-text hover:opacity-65 transition-opacity cursor-pointer"
-        >
+        <button id="back-to-top-btn" type="button"
+          class="inline-flex items-center gap-1.5 t-text hover:opacity-65 transition-opacity cursor-pointer">
           <span>Back to top</span>
           <span>↑</span>
         </button>
@@ -1370,16 +1366,15 @@
   <!-- ========================================================================
        SLIDE-OVER DRAWER 1: CASE STUDY DETAILS
        ======================================================================== -->
-  <div id="case-drawer" class="drawer-backdrop fixed inset-0 z-[80] flex justify-end" role="dialog" aria-modal="true" aria-label="Project case study details">
-    <div class="drawer-panel w-full max-w-[640px] h-full overflow-y-auto p-6 sm:p-10 pb-28 sm:pb-28 flex flex-col justify-between">
+  <div id="case-drawer" class="drawer-backdrop fixed inset-0 z-[80] flex justify-end" role="dialog" aria-modal="true"
+    aria-label="Project case study details">
+    <div
+      class="drawer-panel w-full max-w-[640px] h-full overflow-y-auto p-6 sm:p-10 pb-28 sm:pb-28 flex flex-col justify-between">
       <div>
         <div class="flex items-center justify-between pb-6 border-b t-border sticky top-0 t-bg z-10">
           <span id="case-drawer-index" class="font-mono text-[12px] t-muted">+ Case Study</span>
-          <button
-            type="button"
-            data-close-drawer
-            class="font-mono text-[13px] t-text hover:opacity-60 transition-opacity cursor-pointer py-1 px-2"
-          >
+          <button type="button" data-close-drawer
+            class="font-mono text-[13px] t-text hover:opacity-60 transition-opacity cursor-pointer py-1 px-2">
             Close ×
           </button>
         </div>
@@ -1389,18 +1384,11 @@
       </div>
 
       <div class="pt-6 border-t t-border flex items-center justify-between">
-        <button
-          id="case-drawer-contact-btn"
-          type="button"
-          class="arrow-link text-[14px] font-medium t-text hover:opacity-65 transition-opacity cursor-pointer"
-        >
+        <button id="case-drawer-contact-btn" type="button"
+          class="arrow-link text-[14px] font-medium t-text hover:opacity-65 transition-opacity cursor-pointer">
           Discuss a similar project <span class="arrow-glyph font-mono">↗</span>
         </button>
-        <button
-          type="button"
-          data-close-drawer
-          class="font-mono text-[12px] t-muted hover:opacity-100 cursor-pointer"
-        >
+        <button type="button" data-close-drawer class="font-mono text-[12px] t-muted hover:opacity-100 cursor-pointer">
           ESC
         </button>
       </div>
@@ -1410,15 +1398,13 @@
   <!-- ========================================================================
        SLIDE-OVER DRAWER 2: MORE ABOUT ME (FULL CV CREDENTIALS & SKILLS)
        ======================================================================== -->
-  <div id="about-drawer" class="drawer-backdrop fixed inset-0 z-[80] flex justify-end" role="dialog" aria-modal="true" aria-label="More about Fauzan Zulfa Ramadhan">
+  <div id="about-drawer" class="drawer-backdrop fixed inset-0 z-[80] flex justify-end" role="dialog" aria-modal="true"
+    aria-label="More about me">
     <div class="drawer-panel w-full max-w-[680px] h-full overflow-y-auto p-6 sm:p-10 pb-28 sm:pb-28">
       <div class="flex items-center justify-between pb-6 border-b t-border sticky top-0 t-bg z-10">
-        <span class="font-mono text-[12px] t-muted">+ Fauzan Zulfa Ramadhan</span>
-        <button
-          type="button"
-          data-close-drawer
-          class="font-mono text-[13px] t-text hover:opacity-60 transition-opacity cursor-pointer py-1 px-2"
-        >
+        <span class="font-mono text-[12px] t-muted">+ FAUZAN ZULFA RAMADHAN</span>
+        <button type="button" data-close-drawer
+          class="font-mono text-[13px] t-text hover:opacity-60 transition-opacity cursor-pointer py-1 px-2">
           Close ×
         </button>
       </div>
@@ -1429,7 +1415,8 @@
           <p class="font-mono text-[11px] uppercase tracking-wider t-muted mb-3">01 · Education</p>
           <div class="border t-border rounded-xl p-5 t-card">
             <div class="flex flex-wrap items-baseline justify-between gap-2">
-              <h3 class="text-[18px] sm:text-[19px] font-semibold tracking-tight t-text">State Polytechnic of Malang</h3>
+              <h3 class="text-[18px] sm:text-[19px] font-semibold tracking-tight t-text">State Polytechnic of Malang
+              </h3>
               <span class="font-mono text-[12px] t-muted">Aug 2021 – Sep 2025</span>
             </div>
             <p class="text-[15px] t-text-secondary mt-1">Bachelor of Business Information Systems</p>
@@ -1493,12 +1480,17 @@
               <h4 class="text-[13px] font-medium t-text mb-2">Hard Skills — Web, Mobile &amp; Backend</h4>
               <div class="flex flex-wrap gap-2">
                 <span class="font-mono text-[12px] px-3 py-1.5 rounded-full border t-border t-card t-text">React</span>
-                <span class="font-mono text-[12px] px-3 py-1.5 rounded-full border t-border t-card t-text">Next.js</span>
-                <span class="font-mono text-[12px] px-3 py-1.5 rounded-full border t-border t-card t-text">Express.js</span>
-                <span class="font-mono text-[12px] px-3 py-1.5 rounded-full border t-border t-card t-text">RESTful APIs</span>
-                <span class="font-mono text-[12px] px-3 py-1.5 rounded-full border t-border t-card t-text">Laravel</span>
+                <span
+                  class="font-mono text-[12px] px-3 py-1.5 rounded-full border t-border t-card t-text">Next.js</span>
+                <span
+                  class="font-mono text-[12px] px-3 py-1.5 rounded-full border t-border t-card t-text">Express.js</span>
+                <span class="font-mono text-[12px] px-3 py-1.5 rounded-full border t-border t-card t-text">RESTful
+                  APIs</span>
+                <span
+                  class="font-mono text-[12px] px-3 py-1.5 rounded-full border t-border t-card t-text">Laravel</span>
                 <span class="font-mono text-[12px] px-3 py-1.5 rounded-full border t-border t-card t-text">Golang</span>
-                <span class="font-mono text-[12px] px-3 py-1.5 rounded-full border t-border t-card t-text">Flutter</span>
+                <span
+                  class="font-mono text-[12px] px-3 py-1.5 rounded-full border t-border t-card t-text">Flutter</span>
                 <span class="font-mono text-[12px] px-3 py-1.5 rounded-full border t-border t-card t-text">Python</span>
               </div>
             </div>
@@ -1506,11 +1498,15 @@
             <div>
               <h4 class="text-[13px] font-medium t-text mb-2">Hard Skills — Data, BI &amp; Databases</h4>
               <div class="flex flex-wrap gap-2">
-                <span class="font-mono text-[12px] px-3 py-1.5 rounded-full border t-border t-card t-text">Power BI</span>
-                <span class="font-mono text-[12px] px-3 py-1.5 rounded-full border t-border t-card t-text">Metabase</span>
-                <span class="font-mono text-[12px] px-3 py-1.5 rounded-full border t-border t-card t-text">PostgreSQL</span>
+                <span class="font-mono text-[12px] px-3 py-1.5 rounded-full border t-border t-card t-text">Power
+                  BI</span>
+                <span
+                  class="font-mono text-[12px] px-3 py-1.5 rounded-full border t-border t-card t-text">Metabase</span>
+                <span
+                  class="font-mono text-[12px] px-3 py-1.5 rounded-full border t-border t-card t-text">PostgreSQL</span>
                 <span class="font-mono text-[12px] px-3 py-1.5 rounded-full border t-border t-card t-text">MySQL</span>
-                <span class="font-mono text-[12px] px-3 py-1.5 rounded-full border t-border t-card t-text">Microsoft SQL Server</span>
+                <span class="font-mono text-[12px] px-3 py-1.5 rounded-full border t-border t-card t-text">Microsoft SQL
+                  Server</span>
               </div>
             </div>
 
@@ -1518,7 +1514,8 @@
               <h4 class="text-[13px] font-medium t-text mb-2">Hard Skills — ERP, Digitalization &amp; Tools</h4>
               <div class="flex flex-wrap gap-2">
                 <span class="font-mono text-[12px] px-3 py-1.5 rounded-full border t-border t-card t-text">Odoo</span>
-                <span class="font-mono text-[12px] px-3 py-1.5 rounded-full border t-border t-card t-text">FlowFuse</span>
+                <span
+                  class="font-mono text-[12px] px-3 py-1.5 rounded-full border t-border t-card t-text">FlowFuse</span>
                 <span class="font-mono text-[12px] px-3 py-1.5 rounded-full border t-border t-card t-text">IoT</span>
                 <span class="font-mono text-[12px] px-3 py-1.5 rounded-full border t-border t-card t-text">Git</span>
                 <span class="font-mono text-[12px] px-3 py-1.5 rounded-full border t-border t-card t-text">Figma</span>
@@ -1544,16 +1541,15 @@
   <!-- ========================================================================
        SLIDE-OVER DRAWER 3: CONTACT ("What's your message", NO PHONE/WHATSAPP)
        ======================================================================== -->
-  <div id="contact-drawer" class="drawer-backdrop fixed inset-0 z-[80] flex justify-end" role="dialog" aria-modal="true" aria-label="Contact Fauzan Zulfa Ramadhan">
-    <div class="drawer-panel w-full max-w-[560px] h-full overflow-y-auto p-6 sm:p-10 pb-28 sm:pb-28 flex flex-col justify-between">
+  <div id="contact-drawer" class="drawer-backdrop fixed inset-0 z-[80] flex justify-end" role="dialog" aria-modal="true"
+    aria-label="Contact FAUZAN ZULFA RAMADHAN">
+    <div
+      class="drawer-panel w-full max-w-[560px] h-full overflow-y-auto p-6 sm:p-10 pb-28 sm:pb-28 flex flex-col justify-between">
       <div>
         <div class="flex items-center justify-between pb-6 border-b t-border sticky top-0 t-bg z-10">
           <span class="font-mono text-[12px] t-muted">+ Connect</span>
-          <button
-            type="button"
-            data-close-drawer
-            class="font-mono text-[13px] t-text hover:opacity-60 transition-opacity cursor-pointer py-1 px-2"
-          >
+          <button type="button" data-close-drawer
+            class="font-mono text-[13px] t-text hover:opacity-60 transition-opacity cursor-pointer py-1 px-2">
             Close ×
           </button>
         </div>
@@ -1568,12 +1564,9 @@
 
           <!-- Email Copy & LinkedIn Only (No Phone / No WhatsApp) -->
           <div class="mt-6 grid grid-cols-1 gap-3">
-            <button
-              type="button"
-              data-copy-value="fauzanzulfar@gmail.com"
+            <button type="button" data-copy-value="fauzanzulfar@gmail.com"
               data-copy-label="Email copied: fauzanzulfar@gmail.com"
-              class="copy-btn text-left border t-border rounded-xl p-3.5 t-card hover:opacity-80 transition-opacity cursor-pointer"
-            >
+              class="copy-btn text-left border t-border rounded-xl p-3.5 t-card hover:opacity-80 transition-opacity cursor-pointer">
               <div class="font-mono text-[11px] t-muted flex justify-between">
                 <span>EMAIL</span>
                 <span>COPY</span>
@@ -1581,22 +1574,14 @@
               <div class="text-[13px] font-medium t-text mt-1 truncate">fauzanzulfar@gmail.com</div>
             </button>
 
-            <a
-              href="https://www.linkedin.com/in/fauzanzulfar"
-              target="_blank"
-              rel="noopener noreferrer"
-              class="arrow-link flex items-center justify-between border t-border rounded-xl px-4 py-3 t-card text-[13px] font-medium t-text hover:opacity-80 transition-opacity"
-            >
+            <a href="https://www.linkedin.com/in/fauzanzulfar" target="_blank" rel="noopener noreferrer"
+              class="arrow-link flex items-center justify-between border t-border rounded-xl px-4 py-3 t-card text-[13px] font-medium t-text hover:opacity-80 transition-opacity">
               <span>LinkedIn · linkedin.com/in/fauzanzulfar</span>
               <span class="arrow-glyph font-mono">↗</span>
             </a>
 
-            <a
-              href="https://www.instagram.com/fauzanzulfar/"
-              target="_blank"
-              rel="noopener noreferrer"
-              class="arrow-link flex items-center justify-between border t-border rounded-xl px-4 py-3 t-card text-[13px] font-medium t-text hover:opacity-80 transition-opacity"
-            >
+            <a href="https://www.instagram.com/fauzanzulfar/" target="_blank" rel="noopener noreferrer"
+              class="arrow-link flex items-center justify-between border t-border rounded-xl px-4 py-3 t-card text-[13px] font-medium t-text hover:opacity-80 transition-opacity">
               <span>Instagram · @fauzanzulfar</span>
               <span class="arrow-glyph font-mono">↗</span>
             </a>
@@ -1606,43 +1591,26 @@
           <form id="inquiry-form" class="mt-8 space-y-5" novalidate>
             <div>
               <label for="inq-name" class="block font-mono text-[11px] uppercase t-muted mb-2">Name</label>
-              <input
-                id="inq-name"
-                type="text"
-                required
-                placeholder="Your full name"
-                class="editorial-input w-full py-2.5 text-[15px]"
-              />
+              <input id="inq-name" type="text" required placeholder="Your full name"
+                class="editorial-input w-full py-2.5 text-[15px]" />
             </div>
 
             <div>
               <label for="inq-email" class="block font-mono text-[11px] uppercase t-muted mb-2">Email</label>
-              <input
-                id="inq-email"
-                type="email"
-                required
-                placeholder="you@company.com"
-                class="editorial-input w-full py-2.5 text-[15px]"
-              />
+              <input id="inq-email" type="email" required placeholder="you@company.com"
+                class="editorial-input w-full py-2.5 text-[15px]" />
             </div>
 
             <div>
               <label for="inq-msg" class="block font-mono text-[11px] uppercase t-muted mb-2">Your Message</label>
-              <textarea
-                id="inq-msg"
-                rows="4"
-                required
-                placeholder="Write your message here..."
-                class="editorial-input w-full py-2.5 text-[15px] resize-none"
-              ></textarea>
+              <textarea id="inq-msg" rows="4" required placeholder="Write your message here..."
+                class="editorial-input w-full py-2.5 text-[15px] resize-none"></textarea>
             </div>
 
             <p id="inq-error" class="hidden font-mono text-[12px] text-red-500"></p>
 
-            <button
-              type="submit"
-              class="t-btn-primary arrow-link w-full inline-flex items-center justify-center gap-2 text-[14px] font-medium py-3.5 px-6 rounded-full cursor-pointer"
-            >
+            <button type="submit"
+              class="t-btn-primary arrow-link w-full inline-flex items-center justify-center gap-2 text-[14px] font-medium py-3.5 px-6 rounded-full cursor-pointer">
               <span>Send Message</span>
               <span class="arrow-glyph font-mono">↗</span>
             </button>
@@ -1654,24 +1622,19 @@
               <span class="w-2 h-2 rounded-full bg-emerald-500"></span>
               <span>MESSAGE READY</span>
             </div>
-            <h4 class="text-[20px] font-semibold t-text">Thanks for reaching out, <span id="confirm-name">there</span>!</h4>
+            <h4 class="text-[20px] font-semibold t-text">Thanks for reaching out, <span id="confirm-name">there</span>!
+            </h4>
             <p class="text-[14px] t-muted leading-relaxed">
               Your message is ready to send. Open it directly in your email client or compose another message below.
             </p>
             <div class="flex flex-wrap items-center gap-3 pt-2">
-              <a
-                id="confirm-mailto-link"
-                href="mailto:fauzanzulfar@gmail.com"
-                class="t-btn-primary arrow-link inline-flex items-center gap-2 text-[13px] font-medium px-5 py-2.5 rounded-full"
-              >
+              <a id="confirm-mailto-link" href="mailto:fauzanzulfar@gmail.com"
+                class="t-btn-primary arrow-link inline-flex items-center gap-2 text-[13px] font-medium px-5 py-2.5 rounded-full">
                 <span>Open in Mail App</span>
                 <span class="arrow-glyph font-mono">↗</span>
               </a>
-              <button
-                id="reset-inquiry-btn"
-                type="button"
-                class="t-btn-outline text-[13px] font-medium px-5 py-2.5 rounded-full cursor-pointer"
-              >
+              <button id="reset-inquiry-btn" type="button"
+                class="t-btn-outline text-[13px] font-medium px-5 py-2.5 rounded-full cursor-pointer">
                 Send another
               </button>
             </div>
@@ -2025,6 +1988,7 @@
           {
             num: '01',
             company: 'PT SKF Indonesia',
+            website: 'https://www.skf.com/group',
             role: 'Staff IT / Digitalization Support',
             period: 'Oct 2025 – May 2026',
             location: 'East Jakarta, Indonesia',
@@ -2040,37 +2004,37 @@
             renderMockup: function () {
               return (
                 '<div class="w-full h-full flex flex-col justify-between gap-4 t-card border t-border rounded-xl p-4 sm:p-5">' +
-                  '<div class="flex flex-wrap items-center justify-between gap-2 pb-3 border-b t-border">' +
-                    '<span class="font-mono text-[11px] t-muted">SKF · DIGITAL KANBAN &amp; QR</span>' +
-                    '<span class="font-mono text-[10px] px-2.5 py-0.5 rounded-full border t-border t-text">LIVE FLOW</span>' +
-                  '</div>' +
-                  '<div class="grid grid-cols-1 sm:grid-cols-3 gap-2.5">' +
-                    '<div class="border t-border rounded-lg p-3 t-surface">' +
-                      '<div class="font-mono text-[10px] t-muted">01 · REQUEST</div>' +
-                      '<div class="text-[13px] font-semibold t-text mt-1">Internal E-Comm</div>' +
-                      '<div class="mt-2 h-1.5 w-full rounded-full overflow-hidden" style="background: var(--border);">' +
-                        '<div class="h-full w-4/5 rounded-full" style="background: var(--text);"></div>' +
-                      '</div>' +
-                    '</div>' +
-                    '<div class="border t-border rounded-lg p-3 t-surface">' +
-                      '<div class="font-mono text-[10px] t-muted">02 · KANBAN</div>' +
-                      '<div class="text-[13px] font-semibold t-text mt-1">FlowFuse Node</div>' +
-                      '<div class="mt-2 h-1.5 w-full rounded-full overflow-hidden" style="background: var(--border);">' +
-                        '<div class="h-full w-full rounded-full" style="background: var(--text);"></div>' +
-                      '</div>' +
-                    '</div>' +
-                    '<div class="border t-border rounded-lg p-3 t-surface">' +
-                      '<div class="font-mono text-[10px] t-muted">03 · WAREHOUSE</div>' +
-                      '<div class="text-[13px] font-semibold t-text mt-1">QR Put-Away</div>' +
-                      '<div class="mt-2 h-1.5 w-full rounded-full overflow-hidden" style="background: var(--border);">' +
-                        '<div class="h-full w-11/12 rounded-full" style="background: var(--text);"></div>' +
-                      '</div>' +
-                    '</div>' +
-                  '</div>' +
-                  '<div class="flex flex-wrap items-center justify-between gap-2 pt-3 border-t t-border font-mono text-[11px] t-muted">' +
-                    '<span>MATERIAL TRACKING · AUTOMATED</span>' +
-                    '<span class="t-text">EAST JAKARTA</span>' +
-                  '</div>' +
+                '<div class="flex flex-wrap items-center justify-between gap-2 pb-3 border-b t-border">' +
+                '<span class="font-mono text-[11px] t-muted">SKF · DIGITAL KANBAN &amp; QR</span>' +
+                '<span class="font-mono text-[10px] px-2.5 py-0.5 rounded-full border t-border t-text">LIVE FLOW</span>' +
+                '</div>' +
+                '<div class="grid grid-cols-1 sm:grid-cols-3 gap-2.5">' +
+                '<div class="border t-border rounded-lg p-3 t-surface">' +
+                '<div class="font-mono text-[10px] t-muted">01 · REQUEST</div>' +
+                '<div class="text-[13px] font-semibold t-text mt-1">Internal E-Comm</div>' +
+                '<div class="mt-2 h-1.5 w-full rounded-full overflow-hidden" style="background: var(--border);">' +
+                '<div class="h-full w-4/5 rounded-full" style="background: var(--text);"></div>' +
+                '</div>' +
+                '</div>' +
+                '<div class="border t-border rounded-lg p-3 t-surface">' +
+                '<div class="font-mono text-[10px] t-muted">02 · KANBAN</div>' +
+                '<div class="text-[13px] font-semibold t-text mt-1">FlowFuse Node</div>' +
+                '<div class="mt-2 h-1.5 w-full rounded-full overflow-hidden" style="background: var(--border);">' +
+                '<div class="h-full w-full rounded-full" style="background: var(--text);"></div>' +
+                '</div>' +
+                '</div>' +
+                '<div class="border t-border rounded-lg p-3 t-surface">' +
+                '<div class="font-mono text-[10px] t-muted">03 · WAREHOUSE</div>' +
+                '<div class="text-[13px] font-semibold t-text mt-1">QR Put-Away</div>' +
+                '<div class="mt-2 h-1.5 w-full rounded-full overflow-hidden" style="background: var(--border);">' +
+                '<div class="h-full w-11/12 rounded-full" style="background: var(--text);"></div>' +
+                '</div>' +
+                '</div>' +
+                '</div>' +
+                '<div class="flex flex-wrap items-center justify-between gap-2 pt-3 border-t t-border font-mono text-[11px] t-muted">' +
+                '<span>MATERIAL TRACKING · AUTOMATED</span>' +
+                '<span class="t-text">EAST JAKARTA</span>' +
+                '</div>' +
                 '</div>'
               );
             },
@@ -2078,6 +2042,7 @@
           {
             num: '02',
             company: 'PT Kaltim Prima Coal',
+            website: 'https://www.kpc.co.id/id/',
             role: 'Intern - Business & Performance Improvement',
             period: 'Jan 2025 – May 2025',
             location: 'East Kalimantan, Indonesia',
@@ -2093,28 +2058,28 @@
             renderMockup: function () {
               return (
                 '<div class="w-full h-full flex flex-col justify-between gap-4 t-card border t-border rounded-xl p-4 sm:p-5">' +
-                  '<div class="flex flex-wrap items-center justify-between gap-2 pb-3 border-b t-border">' +
-                    '<span class="font-mono text-[11px] t-muted">KPC · FUEL TELEMETRY BI</span>' +
-                    '<span class="font-mono text-[11px] font-semibold t-text">95% UAT</span>' +
-                  '</div>' +
-                  '<div class="w-full py-2">' +
-                    '<svg viewBox="0 0 320 105" class="w-full h-auto" aria-hidden="true">' +
-                      '<line x1="0" y1="92" x2="320" y2="92" stroke="var(--svg-grid)" stroke-width="1" />' +
-                      '<line x1="0" y1="58" x2="320" y2="58" stroke="var(--svg-grid)" stroke-width="1" stroke-dasharray="3 3" />' +
-                      '<line x1="0" y1="24" x2="320" y2="24" stroke="var(--svg-grid)" stroke-width="1" stroke-dasharray="3 3" />' +
-                      '<rect x="16" y="46" width="28" height="46" rx="4" fill="var(--svg-soft)" />' +
-                      '<rect x="60" y="34" width="28" height="58" rx="4" fill="var(--svg-soft)" />' +
-                      '<rect x="104" y="40" width="28" height="52" rx="4" fill="var(--svg-soft)" />' +
-                      '<rect x="148" y="20" width="28" height="72" rx="4" fill="var(--svg-ink)" />' +
-                      '<rect x="192" y="30" width="28" height="62" rx="4" fill="var(--svg-soft)" />' +
-                      '<rect x="236" y="14" width="28" height="78" rx="4" fill="var(--svg-ink)" />' +
-                      '<rect x="280" y="36" width="28" height="56" rx="4" fill="var(--svg-soft)" />' +
-                    '</svg>' +
-                  '</div>' +
-                  '<div class="flex flex-wrap items-center justify-between gap-2 pt-3 border-t t-border font-mono text-[11px] t-muted">' +
-                    '<span>HEAVY EQUIPMENT · POWER BI</span>' +
-                    '<span class="t-text">REAL-TIME VISIBILITY</span>' +
-                  '</div>' +
+                '<div class="flex flex-wrap items-center justify-between gap-2 pb-3 border-b t-border">' +
+                '<span class="font-mono text-[11px] t-muted">KPC · FUEL TELEMETRY BI</span>' +
+                '<span class="font-mono text-[11px] font-semibold t-text">95% UAT</span>' +
+                '</div>' +
+                '<div class="w-full py-2">' +
+                '<svg viewBox="0 0 320 105" class="w-full h-auto" aria-hidden="true">' +
+                '<line x1="0" y1="92" x2="320" y2="92" stroke="var(--svg-grid)" stroke-width="1" />' +
+                '<line x1="0" y1="58" x2="320" y2="58" stroke="var(--svg-grid)" stroke-width="1" stroke-dasharray="3 3" />' +
+                '<line x1="0" y1="24" x2="320" y2="24" stroke="var(--svg-grid)" stroke-width="1" stroke-dasharray="3 3" />' +
+                '<rect x="16" y="46" width="28" height="46" rx="4" fill="var(--svg-soft)" />' +
+                '<rect x="60" y="34" width="28" height="58" rx="4" fill="var(--svg-soft)" />' +
+                '<rect x="104" y="40" width="28" height="52" rx="4" fill="var(--svg-soft)" />' +
+                '<rect x="148" y="20" width="28" height="72" rx="4" fill="var(--svg-ink)" />' +
+                '<rect x="192" y="30" width="28" height="62" rx="4" fill="var(--svg-soft)" />' +
+                '<rect x="236" y="14" width="28" height="78" rx="4" fill="var(--svg-ink)" />' +
+                '<rect x="280" y="36" width="28" height="56" rx="4" fill="var(--svg-soft)" />' +
+                '</svg>' +
+                '</div>' +
+                '<div class="flex flex-wrap items-center justify-between gap-2 pt-3 border-t t-border font-mono text-[11px] t-muted">' +
+                '<span>HEAVY EQUIPMENT · POWER BI</span>' +
+                '<span class="t-text">REAL-TIME VISIBILITY</span>' +
+                '</div>' +
                 '</div>'
               );
             },
@@ -2122,6 +2087,7 @@
           {
             num: '03',
             company: 'PT Mitra Tekindo (Apergu Solutions)',
+            website: 'https://apergu.com/id',
             role: 'Data Analyst Intern',
             period: 'Aug 2024 – Nov 2024',
             location: 'West Jakarta, Indonesia',
@@ -2136,29 +2102,29 @@
             renderMockup: function () {
               return (
                 '<div class="w-full h-full flex flex-col justify-between gap-4 t-card border t-border rounded-xl p-4 sm:p-5">' +
-                  '<div class="flex flex-wrap items-center justify-between gap-2 pb-3 border-b t-border">' +
-                    '<span class="font-mono text-[11px] t-muted">APERGU · METABASE SUITE</span>' +
-                    '<span class="font-mono text-[11px] font-semibold t-text">1,000+ RECORDS</span>' +
-                  '</div>' +
-                  '<div class="grid grid-cols-1 sm:grid-cols-2 gap-3">' +
-                    '<div class="border t-border rounded-lg p-3.5 t-surface">' +
-                      '<div class="font-mono text-[10px] t-muted">SOURCES INTEGRATED</div>' +
-                      '<div class="mt-2 space-y-1.5 font-mono text-[11px] t-text">' +
-                        '<div class="flex justify-between"><span>Airwave</span><span class="t-muted">OK</span></div>' +
-                        '<div class="flex justify-between"><span>MS Excel</span><span class="t-muted">OK</span></div>' +
-                        '<div class="flex justify-between"><span>Google Analytics</span><span class="t-muted">OK</span></div>' +
-                      '</div>' +
-                    '</div>' +
-                    '<div class="border t-border rounded-lg p-3.5 t-surface flex flex-col justify-between">' +
-                      '<div class="font-mono text-[10px] t-muted">OUTPUT</div>' +
-                      '<div class="text-[24px] font-semibold tracking-tight t-text mt-1">3+</div>' +
-                      '<div class="text-[12px] t-muted">Executive Financial Dashboards</div>' +
-                    '</div>' +
-                  '</div>' +
-                  '<div class="flex flex-wrap items-center justify-between gap-2 pt-3 border-t t-border font-mono text-[11px] t-muted">' +
-                    '<span>STANDARDIZED FINANCIAL DATA</span>' +
-                    '<span class="t-text">WEST JAKARTA</span>' +
-                  '</div>' +
+                '<div class="flex flex-wrap items-center justify-between gap-2 pb-3 border-b t-border">' +
+                '<span class="font-mono text-[11px] t-muted">APERGU · METABASE SUITE</span>' +
+                '<span class="font-mono text-[11px] font-semibold t-text">1,000+ RECORDS</span>' +
+                '</div>' +
+                '<div class="grid grid-cols-1 sm:grid-cols-2 gap-3">' +
+                '<div class="border t-border rounded-lg p-3.5 t-surface">' +
+                '<div class="font-mono text-[10px] t-muted">SOURCES INTEGRATED</div>' +
+                '<div class="mt-2 space-y-1.5 font-mono text-[11px] t-text">' +
+                '<div class="flex justify-between"><span>Airwave</span><span class="t-muted">OK</span></div>' +
+                '<div class="flex justify-between"><span>MS Excel</span><span class="t-muted">OK</span></div>' +
+                '<div class="flex justify-between"><span>Google Analytics</span><span class="t-muted">OK</span></div>' +
+                '</div>' +
+                '</div>' +
+                '<div class="border t-border rounded-lg p-3.5 t-surface flex flex-col justify-between">' +
+                '<div class="font-mono text-[10px] t-muted">OUTPUT</div>' +
+                '<div class="text-[24px] font-semibold tracking-tight t-text mt-1">3+</div>' +
+                '<div class="text-[12px] t-muted">Executive Financial Dashboards</div>' +
+                '</div>' +
+                '</div>' +
+                '<div class="flex flex-wrap items-center justify-between gap-2 pt-3 border-t t-border font-mono text-[11px] t-muted">' +
+                '<span>STANDARDIZED FINANCIAL DATA</span>' +
+                '<span class="t-text">WEST JAKARTA</span>' +
+                '</div>' +
                 '</div>'
               );
             },
@@ -2166,6 +2132,7 @@
           {
             num: '04',
             company: 'PT Ctech ERP Indonesia',
+            website: 'https://ctech-erp.my.id/',
             role: 'Odoo Consultant Intern',
             period: 'Sep 2024 – Mar 2025',
             location: 'Bekasi, Indonesia',
@@ -2180,32 +2147,32 @@
             renderMockup: function () {
               return (
                 '<div class="w-full h-full flex flex-col justify-between gap-4 t-card border t-border rounded-xl p-4 sm:p-5">' +
-                  '<div class="flex flex-wrap items-center justify-between gap-2 pb-3 border-b t-border">' +
-                    '<span class="font-mono text-[11px] t-muted">CTECH · ODOO MODULES</span>' +
-                    '<span class="font-mono text-[10px] px-2.5 py-0.5 rounded-full border t-border t-text">4+ MODULES</span>' +
-                  '</div>' +
-                  '<div class="grid grid-cols-2 gap-2.5">' +
-                    '<div class="border t-border rounded-lg p-3 t-surface">' +
-                      '<div class="font-mono text-[10px] t-muted">MOD 01</div>' +
-                      '<div class="text-[13px] font-semibold t-text mt-1">Inventory Sync</div>' +
-                    '</div>' +
-                    '<div class="border t-border rounded-lg p-3 t-surface">' +
-                      '<div class="font-mono text-[10px] t-muted">MOD 02</div>' +
-                      '<div class="text-[13px] font-semibold t-text mt-1">Procurement</div>' +
-                    '</div>' +
-                    '<div class="border t-border rounded-lg p-3 t-surface">' +
-                      '<div class="font-mono text-[10px] t-muted">MOD 03</div>' +
-                      '<div class="text-[13px] font-semibold t-text mt-1">Workflow Rules</div>' +
-                    '</div>' +
-                    '<div class="border t-border rounded-lg p-3 t-btn-primary">' +
-                      '<div class="font-mono text-[10px] opacity-70">SIMULATION</div>' +
-                      '<div class="text-[13px] font-semibold mt-1">ERP Sandbox</div>' +
-                    '</div>' +
-                  '</div>' +
-                  '<div class="flex flex-wrap items-center justify-between gap-2 pt-3 border-t t-border font-mono text-[11px] t-muted">' +
-                    '<span>PYTHON · POSTGRESQL</span>' +
-                    '<span class="t-text">BEKASI, ID</span>' +
-                  '</div>' +
+                '<div class="flex flex-wrap items-center justify-between gap-2 pb-3 border-b t-border">' +
+                '<span class="font-mono text-[11px] t-muted">CTECH · ODOO MODULES</span>' +
+                '<span class="font-mono text-[10px] px-2.5 py-0.5 rounded-full border t-border t-text">4+ MODULES</span>' +
+                '</div>' +
+                '<div class="grid grid-cols-2 gap-2.5">' +
+                '<div class="border t-border rounded-lg p-3 t-surface">' +
+                '<div class="font-mono text-[10px] t-muted">MOD 01</div>' +
+                '<div class="text-[13px] font-semibold t-text mt-1">Inventory Sync</div>' +
+                '</div>' +
+                '<div class="border t-border rounded-lg p-3 t-surface">' +
+                '<div class="font-mono text-[10px] t-muted">MOD 02</div>' +
+                '<div class="text-[13px] font-semibold t-text mt-1">Procurement</div>' +
+                '</div>' +
+                '<div class="border t-border rounded-lg p-3 t-surface">' +
+                '<div class="font-mono text-[10px] t-muted">MOD 03</div>' +
+                '<div class="text-[13px] font-semibold t-text mt-1">Workflow Rules</div>' +
+                '</div>' +
+                '<div class="border t-border rounded-lg p-3 t-btn-primary">' +
+                '<div class="font-mono text-[10px] opacity-70">SIMULATION</div>' +
+                '<div class="text-[13px] font-semibold mt-1">ERP Sandbox</div>' +
+                '</div>' +
+                '</div>' +
+                '<div class="flex flex-wrap items-center justify-between gap-2 pt-3 border-t t-border font-mono text-[11px] t-muted">' +
+                '<span>PYTHON · POSTGRESQL</span>' +
+                '<span class="t-text">BEKASI, ID</span>' +
+                '</div>' +
                 '</div>'
               );
             },
@@ -2213,6 +2180,7 @@
           {
             num: '05',
             company: 'PT Telkom Indonesia (Persero) Tbk',
+            website: 'https://www.telkom.co.id/',
             role: 'Drafter & Web Developer Intern',
             period: 'Feb 2024 – May 2024',
             location: 'Tarakan, Indonesia',
@@ -2229,25 +2197,25 @@
             renderMockup: function () {
               return (
                 '<div class="w-full h-full flex flex-col justify-between gap-4 t-card border t-border rounded-xl p-4 sm:p-5">' +
-                  '<div class="flex flex-wrap items-center justify-between gap-2 pb-3 border-b t-border">' +
-                    '<span class="font-mono text-[11px] t-muted">TELKOM · MAPPING PORTAL</span>' +
-                    '<span class="font-mono text-[10px] px-2.5 py-0.5 rounded-full border t-border t-text">3+ CITIES</span>' +
-                  '</div>' +
-                  '<div class="w-full py-1">' +
-                    '<svg viewBox="0 0 320 100" class="w-full h-auto" aria-hidden="true">' +
-                      '<path d="M 28 74 Q 100 16, 162 50 T 292 30" fill="none" stroke="var(--svg-ink)" stroke-width="1.8" />' +
-                      '<path d="M 28 74 L 118 80 L 222 66 L 292 30" fill="none" stroke="var(--svg-soft)" stroke-width="1.4" stroke-dasharray="4 4" />' +
-                      '<circle cx="28" cy="74" r="5" fill="var(--svg-ink)" />' +
-                      '<circle cx="162" cy="50" r="5" fill="var(--svg-ink)" />' +
-                      '<circle cx="292" cy="30" r="5" fill="var(--svg-ink)" />' +
-                      '<circle cx="118" cy="80" r="3.5" fill="var(--svg-muted)" />' +
-                      '<circle cx="222" cy="66" r="3.5" fill="var(--svg-muted)" />' +
-                    '</svg>' +
-                  '</div>' +
-                  '<div class="flex flex-wrap items-center justify-between gap-2 pt-3 border-t t-border font-mono text-[11px] t-muted">' +
-                    '<span>300+ VERIFICATIONS / MO</span>' +
-                    '<span class="t-text">NORTH KALIMANTAN</span>' +
-                  '</div>' +
+                '<div class="flex flex-wrap items-center justify-between gap-2 pb-3 border-b t-border">' +
+                '<span class="font-mono text-[11px] t-muted">TELKOM · MAPPING PORTAL</span>' +
+                '<span class="font-mono text-[10px] px-2.5 py-0.5 rounded-full border t-border t-text">3+ CITIES</span>' +
+                '</div>' +
+                '<div class="w-full py-1">' +
+                '<svg viewBox="0 0 320 100" class="w-full h-auto" aria-hidden="true">' +
+                '<path d="M 28 74 Q 100 16, 162 50 T 292 30" fill="none" stroke="var(--svg-ink)" stroke-width="1.8" />' +
+                '<path d="M 28 74 L 118 80 L 222 66 L 292 30" fill="none" stroke="var(--svg-soft)" stroke-width="1.4" stroke-dasharray="4 4" />' +
+                '<circle cx="28" cy="74" r="5" fill="var(--svg-ink)" />' +
+                '<circle cx="162" cy="50" r="5" fill="var(--svg-ink)" />' +
+                '<circle cx="292" cy="30" r="5" fill="var(--svg-ink)" />' +
+                '<circle cx="118" cy="80" r="3.5" fill="var(--svg-muted)" />' +
+                '<circle cx="222" cy="66" r="3.5" fill="var(--svg-muted)" />' +
+                '</svg>' +
+                '</div>' +
+                '<div class="flex flex-wrap items-center justify-between gap-2 pt-3 border-t t-border font-mono text-[11px] t-muted">' +
+                '<span>300+ VERIFICATIONS / MO</span>' +
+                '<span class="t-text">NORTH KALIMANTAN</span>' +
+                '</div>' +
                 '</div>'
               );
             },
@@ -2255,6 +2223,7 @@
           {
             num: '06',
             company: 'PT Adma Digital Solusi',
+            website: 'https://adsdigitalpartner.co.id/',
             role: 'Front End Engineering Intern',
             period: 'Sep 2023 – Nov 2023',
             location: 'Malang, Indonesia',
@@ -2270,30 +2239,30 @@
             renderMockup: function () {
               return (
                 '<div class="w-full h-full flex flex-col justify-between gap-4 t-card border t-border rounded-xl p-4 sm:p-5">' +
-                  '<div class="flex flex-wrap items-center justify-between gap-2 pb-3 border-b t-border">' +
-                    '<span class="font-mono text-[11px] t-muted">UMKM XPRESS STORE · UI</span>' +
-                    '<span class="font-mono text-[10px] px-2.5 py-0.5 rounded-full border t-border t-text">5+ FLOWS</span>' +
-                  '</div>' +
-                  '<div class="space-y-2.5">' +
-                    '<div class="flex items-center justify-between gap-3 border t-border rounded-lg p-3 t-surface">' +
-                      '<div>' +
-                        '<div class="text-[13px] font-semibold t-text">Purchase Flow Alert</div>' +
-                        '<div class="font-mono text-[10px] t-muted">Order &amp; Checkout Status</div>' +
-                      '</div>' +
-                      '<span class="w-2 h-2 rounded-full bg-emerald-500 shrink-0"></span>' +
-                    '</div>' +
-                    '<div class="flex items-center justify-between gap-3 border t-border rounded-lg p-3 t-surface">' +
-                      '<div>' +
-                        '<div class="text-[13px] font-semibold t-text">New Product &amp; Activity Feed</div>' +
-                        '<div class="font-mono text-[10px] t-muted">Customer &amp; Admin Routing</div>' +
-                      '</div>' +
-                      '<span class="font-mono text-[10px] t-muted">3+ NOTIFS</span>' +
-                    '</div>' +
-                  '</div>' +
-                  '<div class="flex flex-wrap items-center justify-between gap-2 pt-3 border-t t-border font-mono text-[11px] t-muted">' +
-                    '<span>LANDING PAGE &amp; UX OVERHAUL</span>' +
-                    '<span class="t-text">MALANG, ID</span>' +
-                  '</div>' +
+                '<div class="flex flex-wrap items-center justify-between gap-2 pb-3 border-b t-border">' +
+                '<span class="font-mono text-[11px] t-muted">UMKM XPRESS STORE · UI</span>' +
+                '<span class="font-mono text-[10px] px-2.5 py-0.5 rounded-full border t-border t-text">5+ FLOWS</span>' +
+                '</div>' +
+                '<div class="space-y-2.5">' +
+                '<div class="flex items-center justify-between gap-3 border t-border rounded-lg p-3 t-surface">' +
+                '<div>' +
+                '<div class="text-[13px] font-semibold t-text">Purchase Flow Alert</div>' +
+                '<div class="font-mono text-[10px] t-muted">Order &amp; Checkout Status</div>' +
+                '</div>' +
+                '<span class="w-2 h-2 rounded-full bg-emerald-500 shrink-0"></span>' +
+                '</div>' +
+                '<div class="flex items-center justify-between gap-3 border t-border rounded-lg p-3 t-surface">' +
+                '<div>' +
+                '<div class="text-[13px] font-semibold t-text">New Product &amp; Activity Feed</div>' +
+                '<div class="font-mono text-[10px] t-muted">Customer &amp; Admin Routing</div>' +
+                '</div>' +
+                '<span class="font-mono text-[10px] t-muted">3+ NOTIFS</span>' +
+                '</div>' +
+                '</div>' +
+                '<div class="flex flex-wrap items-center justify-between gap-2 pt-3 border-t t-border font-mono text-[11px] t-muted">' +
+                '<span>LANDING PAGE &amp; UX OVERHAUL</span>' +
+                '<span class="t-text">MALANG, ID</span>' +
+                '</div>' +
                 '</div>'
               );
             },
@@ -2425,8 +2394,8 @@
               .map(function (item) {
                 return (
                   '<li class="flex items-start gap-3 text-[15px] leading-relaxed t-text-secondary">' +
-                    '<span class="font-mono text-[12px] t-muted mt-1">—</span>' +
-                    '<span>' + item + '</span>' +
+                  '<span class="font-mono text-[12px] t-muted mt-1">—</span>' +
+                  '<span>' + item + '</span>' +
                   '</li>'
                 );
               })
@@ -2440,26 +2409,32 @@
 
             bodyEl.innerHTML =
               '<div class="space-y-7">' +
-                '<div>' +
-                  '<div class="flex flex-wrap items-center justify-between gap-2 font-mono text-[12px] t-muted mb-2">' +
-                    '<span>' + proj.category + '</span>' +
-                    '<span>' + proj.period + '</span>' +
-                  '</div>' +
-                  '<h3 class="heading-editorial text-[28px] sm:text-[34px] font-semibold t-text">' + proj.company + '</h3>' +
-                  '<p class="text-[16px] font-medium t-text-secondary mt-1">' + proj.role + '</p>' +
-                  '<p class="font-mono text-[12px] t-muted mt-1">' + proj.location + '</p>' +
-                '</div>' +
-                '<div class="min-h-[220px] rounded-xl border t-border t-surface p-4 flex items-stretch">' +
-                  proj.renderMockup() +
-                '</div>' +
-                '<div>' +
-                  '<p class="font-mono text-[11px] uppercase tracking-wider t-muted mb-3">Key Contributions &amp; Impact</p>' +
-                  '<ul class="space-y-3">' + achievementsHtml + '</ul>' +
-                '</div>' +
-                '<div>' +
-                  '<p class="font-mono text-[11px] uppercase tracking-wider t-muted mb-3">Technologies &amp; Scope</p>' +
-                  '<div class="flex flex-wrap gap-2">' + stackHtml + '</div>' +
-                '</div>' +
+              '<div>' +
+              '<div class="flex flex-wrap items-center justify-between gap-2 font-mono text-[12px] t-muted mb-2">' +
+              '<span>' + proj.category + '</span>' +
+              '<span>' + proj.period + '</span>' +
+              '</div>' +
+              '<h3 class="heading-editorial text-[28px] sm:text-[34px] font-semibold t-text">' + proj.company + '</h3>' +
+              '<p class="text-[16px] font-medium t-text-secondary mt-1">' + proj.role + '</p>' +
+              '<p class="font-mono text-[12px] t-muted mt-1">' + proj.location + '</p>' +
+              (proj.website
+                ? '<a href="' + proj.website + '" target="_blank" rel="noopener noreferrer" class="arrow-link inline-flex items-center gap-1.5 font-mono text-[12px] t-text border-b pb-0.5 mt-3 hover:opacity-65 transition-opacity" style="border-color: var(--border-strong);">' +
+                '<span>Visit company website</span>' +
+                '<span class="arrow-glyph">↗</span>' +
+                '</a>'
+                : '') +
+              '</div>' +
+              '<div class="min-h-[220px] rounded-xl border t-border t-surface p-4 flex items-stretch">' +
+              proj.renderMockup() +
+              '</div>' +
+              '<div>' +
+              '<p class="font-mono text-[11px] uppercase tracking-wider t-muted mb-3">Key Contributions &amp; Impact</p>' +
+              '<ul class="space-y-3">' + achievementsHtml + '</ul>' +
+              '</div>' +
+              '<div>' +
+              '<p class="font-mono text-[11px] uppercase tracking-wider t-muted mb-3">Technologies &amp; Scope</p>' +
+              '<div class="flex flex-wrap gap-2">' + stackHtml + '</div>' +
+              '</div>' +
               '</div>';
           }
 
@@ -2482,23 +2457,29 @@
 
             infoContainer.innerHTML =
               '<div class="space-y-4">' +
-                '<div class="flex flex-wrap items-center justify-between gap-2 font-mono text-[12px] t-muted">' +
-                  '<span>' + proj.num + ' · ' + proj.category + '</span>' +
-                  '<span>' + proj.period + '</span>' +
-                '</div>' +
-                '<div>' +
-                  '<h3 class="heading-editorial text-[28px] sm:text-[36px] font-semibold t-text">' + proj.company + '</h3>' +
-                  '<p class="text-[15px] sm:text-[16px] font-medium t-text-secondary mt-1">' + proj.role + '</p>' +
-                  '<p class="font-mono text-[12px] t-muted mt-1">' + proj.location + '</p>' +
-                '</div>' +
-                '<p class="text-[15px] leading-[1.68] t-muted">' + proj.summary + '</p>' +
-                '<div class="flex flex-wrap gap-2 pt-1">' + stackTags + '</div>' +
+              '<div class="flex flex-wrap items-center justify-between gap-2 font-mono text-[12px] t-muted">' +
+              '<span>' + proj.num + ' · ' + proj.category + '</span>' +
+              '<span>' + proj.period + '</span>' +
               '</div>' +
-              '<div class="pt-4">' +
-                '<button type="button" id="active-view-details-btn" class="arrow-link inline-flex items-center gap-2 text-[15px] font-medium t-text border-b pb-1 hover:opacity-65 transition-opacity cursor-pointer" style="border-color: var(--text);">' +
-                  '<span>View details</span>' +
-                  '<span class="arrow-glyph font-mono">↗</span>' +
-                '</button>' +
+              '<div>' +
+              '<h3 class="heading-editorial text-[28px] sm:text-[36px] font-semibold t-text">' + proj.company + '</h3>' +
+              '<p class="text-[15px] sm:text-[16px] font-medium t-text-secondary mt-1">' + proj.role + '</p>' +
+              '<p class="font-mono text-[12px] t-muted mt-1">' + proj.location + '</p>' +
+              '</div>' +
+              '<p class="text-[15px] leading-[1.68] t-muted">' + proj.summary + '</p>' +
+              '<div class="flex flex-wrap gap-2 pt-1">' + stackTags + '</div>' +
+              '</div>' +
+              '<div class="pt-4 flex flex-wrap items-center gap-x-6 gap-y-3">' +
+              '<button type="button" id="active-view-details-btn" class="arrow-link inline-flex items-center gap-2 text-[15px] font-medium t-text border-b pb-1 hover:opacity-65 transition-opacity cursor-pointer" style="border-color: var(--text);">' +
+              '<span>View details</span>' +
+              '<span class="arrow-glyph font-mono">↗</span>' +
+              '</button>' +
+              (proj.website
+                ? '<a href="' + proj.website + '" target="_blank" rel="noopener noreferrer" class="arrow-link inline-flex items-center gap-2 text-[14px] sm:text-[15px] font-medium t-muted hover:opacity-75 transition-opacity border-b pb-1" style="border-color: var(--border-strong);">' +
+                '<span>Company website</span>' +
+                '<span class="arrow-glyph font-mono">↗</span>' +
+                '</a>'
+                : '') +
               '</div>';
 
             var detailBtn = document.getElementById('active-view-details-btn');
@@ -2516,14 +2497,14 @@
               direction === 'prev'
                 ? 'is-switching-prev'
                 : direction === 'next'
-                ? 'is-switching-next'
-                : 'is-switching';
+                  ? 'is-switching-next'
+                  : 'is-switching';
             var enterClass =
               direction === 'prev'
                 ? 'is-entering-prev'
                 : direction === 'next'
-                ? 'is-entering-next'
-                : '';
+                  ? 'is-entering-next'
+                  : '';
 
             stageEl.classList.remove(
               'is-switching',
@@ -2563,24 +2544,29 @@
             .map(function (proj, i) {
               return (
                 '<article data-project-card="' + i + '" role="button" tabindex="0" style="transition-delay:' + (i * 60) + 'ms;" class="project-grid-card interactive-surface accent-surface grid-card-animate group border t-border rounded-2xl p-5 sm:p-6 t-card flex flex-col justify-between gap-5 cursor-pointer hover:-translate-y-1">' +
-                  '<div class="space-y-4">' +
-                    '<div class="flex flex-wrap items-center justify-between gap-2 font-mono text-[11px] t-muted">' +
-                      '<span>' + proj.num + ' · ' + proj.category + '</span>' +
-                      '<span>' + proj.period + '</span>' +
-                    '</div>' +
-                    '<div class="min-h-[220px] rounded-xl border t-border t-surface p-3 flex items-stretch">' +
-                      proj.renderMockup() +
-                    '</div>' +
-                    '<div>' +
-                      '<h3 class="text-[20px] sm:text-[22px] font-semibold tracking-tight t-text">' + proj.company + '</h3>' +
-                      '<p class="text-[14px] t-text-secondary mt-0.5">' + proj.role + '</p>' +
-                      '<p class="text-[14px] t-muted mt-2 leading-relaxed">' + proj.summary + '</p>' +
-                    '</div>' +
-                  '</div>' +
-                  '<div class="pt-3 border-t t-border flex items-center justify-between font-mono text-[12px] t-text">' +
-                    '<span>' + proj.location + '</span>' +
-                    '<span class="arrow-link">View details <span class="arrow-glyph">↗</span></span>' +
-                  '</div>' +
+                '<div class="space-y-4">' +
+                '<div class="flex flex-wrap items-center justify-between gap-2 font-mono text-[11px] t-muted">' +
+                '<span>' + proj.num + ' · ' + proj.category + '</span>' +
+                '<span>' + proj.period + '</span>' +
+                '</div>' +
+                '<div class="min-h-[220px] rounded-xl border t-border t-surface p-3 flex items-stretch">' +
+                proj.renderMockup() +
+                '</div>' +
+                '<div>' +
+                '<h3 class="text-[20px] sm:text-[22px] font-semibold tracking-tight t-text">' + proj.company + '</h3>' +
+                '<p class="text-[14px] t-text-secondary mt-0.5">' + proj.role + '</p>' +
+                '<p class="text-[14px] t-muted mt-2 leading-relaxed">' + proj.summary + '</p>' +
+                '</div>' +
+                '</div>' +
+                '<div class="pt-3 border-t t-border flex flex-wrap items-center justify-between gap-2 font-mono text-[12px] t-text">' +
+                '<span class="t-muted">' + proj.location + '</span>' +
+                '<div class="flex items-center gap-4">' +
+                (proj.website
+                  ? '<a href="' + proj.website + '" target="_blank" rel="noopener noreferrer" onclick="event.stopPropagation()" class="arrow-link t-muted hover:opacity-75 transition-opacity">Website <span class="arrow-glyph">↗</span></a>'
+                  : '') +
+                '<span class="arrow-link">Details <span class="arrow-glyph">↗</span></span>' +
+                '</div>' +
+                '</div>' +
                 '</article>'
               );
             })
@@ -3122,4 +3108,5 @@
     })();
   </script>
 </body>
+
 </html>
